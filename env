@@ -1,0 +1,5 @@
+export TELEGRAM_BOT_TOKEN=9243822832:Bleee
+go run . -chat-id
+
+export TELEGRAM_CHAT_ID=Blah
+go run . -test
